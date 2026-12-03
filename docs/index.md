@@ -20,6 +20,11 @@ limitations under the License.
 Follow dependencies, inspect input and output contracts, and navigate nested
 workflows in your browser. Generated pages work offline without a web server.
 
+!!! important "Python version support"
+
+    Starting with version 0.2.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
+
 ## Try it
 
 From a checkout, install the plugin and CLI runtime, then render the included example:

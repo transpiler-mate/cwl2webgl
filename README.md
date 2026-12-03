@@ -25,9 +25,13 @@ limitations under the License.
 interactive, offline HTML explorer. Browse workflow dependencies, open nested
 workflows, and inspect ports and step bindings without running the workflow.
 
+> [!IMPORTANT]
+> Starting with version 0.2.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
+
 ## Install and run
 
-Requires Python 3.10 or newer. From a checkout of this repository:
+Requires Python 3.11 or newer. From a checkout of this repository:
 
 ```console
 python -m pip install . transpiler-mate-runtime
@@ -99,7 +103,7 @@ hatch run test:test
 hatch build
 ```
 
-The test matrix covers Python 3.10–3.14. Python tests exercise real cwl-utils
+The test matrix covers Python 3.11–3.15. Python tests exercise real cwl-utils
 DOMs for CWL 1.0, 1.1, and 1.2; loader and runtime integration tests are optional.
 Install and run the pre-commit hooks with:
 
